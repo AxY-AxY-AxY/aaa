@@ -1,8 +1,8 @@
 {
   "schema": "xday.ranklab.keyword-feed.v1",
   "mode": "keywords_only",
-  "generated_at": "2026-12-11T10:17:36+00:00",
-  "source_snapshot_at": "2026-12-11T10:17:30+00:00",
+  "generated_at": "2026-12-12T10:33:58+00:00",
+  "source_snapshot_at": "2026-12-12T10:33:51+00:00",
   "purpose": "Choose relevant SEO keywords for EXISTING video content; not video topics.",
   "methodology": "Autocomplete appearances are relative evidence, not monthly search volumes. Competitor strength is derived from a small public video sample.",
   "constraints": {
@@ -13,9 +13,9 @@
     "schedule_changes": false
   },
   "counts": {
-    "all": 171,
-    "verified": 16,
-    "investigate": 155
+    "all": 175,
+    "verified": 15,
+    "investigate": 160
   },
   "keywords": [
     {
@@ -87,23 +87,6 @@
       "rank": 4
     },
     {
-      "keyword": "ヴァロラント チート",
-      "market": "JP",
-      "product": "VALORANT",
-      "status": "verified",
-      "score_proxy": 66,
-      "evidence": {
-        "autocomplete_hits": 1,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": 4,
-        "competitor_sample": 10,
-        "competitor_strength": 42.0,
-        "competitor_median_views": 769,
-        "checked_at": "2026-12-11T10:17:30+00:00"
-      },
-      "rank": 5
-    },
-    {
       "keyword": "apex colorbot",
       "market": "US",
       "product": "Colorbot",
@@ -118,7 +101,7 @@
         "competitor_median_views": 1310,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 6
+      "rank": 5
     },
     {
       "keyword": "VALORANT カラーボット",
@@ -133,7 +116,24 @@
         "competitor_sample": 10,
         "competitor_strength": 53.0,
         "competitor_median_views": 266,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 6
+    },
+    {
+      "keyword": "ヴァロラント チート",
+      "market": "JP",
+      "product": "VALORANT",
+      "status": "verified",
+      "score_proxy": 64,
+      "evidence": {
+        "autocomplete_hits": 1,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": 4,
+        "competitor_sample": 10,
+        "competitor_strength": 47.0,
+        "competitor_median_views": 806,
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
       "rank": 7
     },
@@ -165,9 +165,9 @@
         "autocomplete_probes": 2,
         "autocomplete_best_rank": 4,
         "competitor_sample": 10,
-        "competitor_strength": 52.0,
-        "competitor_median_views": 66484,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "competitor_strength": 51.0,
+        "competitor_median_views": 35734,
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
       "rank": 9
     },
@@ -274,23 +274,6 @@
       "rank": 15
     },
     {
-      "keyword": "フォートナイト チート",
-      "market": "JP",
-      "product": "Fortnite",
-      "status": "verified",
-      "score_proxy": 54,
-      "evidence": {
-        "autocomplete_hits": 1,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": 5,
-        "competitor_sample": 10,
-        "competitor_strength": 67.0,
-        "competitor_median_views": 70252,
-        "checked_at": "2026-12-11T10:17:30+00:00"
-      },
-      "rank": 16
-    },
-    {
       "keyword": "VALORANT VEXION",
       "market": "JP",
       "product": "VALORANT",
@@ -305,7 +288,7 @@
         "competitor_median_views": 89,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 17
+      "rank": 16
     },
     {
       "keyword": "色認識 チート 設定",
@@ -322,7 +305,7 @@
         "competitor_median_views": 42,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 18
+      "rank": 17
     },
     {
       "keyword": "ヴァロラント 色認識",
@@ -339,7 +322,7 @@
         "competitor_median_views": 42,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 19
+      "rank": 18
     },
     {
       "keyword": "HWID スプーファー 販売",
@@ -354,9 +337,9 @@
         "competitor_sample": 10,
         "competitor_strength": 32.0,
         "competitor_median_views": 110,
-        "checked_at": "2026-12-06T01:43:01+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 20
+      "rank": 19
     },
     {
       "keyword": "APEX カラーボット",
@@ -373,7 +356,7 @@
         "competitor_median_views": 298,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 21
+      "rank": 20
     },
     {
       "keyword": "에이펙스 치트 구매",
@@ -390,7 +373,7 @@
         "competitor_median_views": 184,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 22
+      "rank": 21
     },
     {
       "keyword": "HWID スプーファー 比較",
@@ -407,7 +390,7 @@
         "competitor_median_views": 96,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 23
+      "rank": 22
     },
     {
       "keyword": "VALORANT カラーボット 比較",
@@ -424,7 +407,7 @@
         "competitor_median_views": 304,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 24
+      "rank": 23
     },
     {
       "keyword": "ヴァロラント チート おすすめ",
@@ -441,7 +424,7 @@
         "competitor_median_views": 440,
         "checked_at": "2026-12-05T02:28:10+00:00"
       },
-      "rank": 25
+      "rank": 24
     },
     {
       "keyword": "カラーボット 導入",
@@ -456,9 +439,9 @@
         "competitor_sample": 10,
         "competitor_strength": 38.0,
         "competitor_median_views": 360,
-        "checked_at": "2026-12-09T04:49:57+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 26
+      "rank": 25
     },
     {
       "keyword": "ヴァロラント カラーボット",
@@ -475,7 +458,7 @@
         "competitor_median_views": 260,
         "checked_at": "2026-12-03T20:34:18+00:00"
       },
-      "rank": 27
+      "rank": 26
     },
     {
       "keyword": "VALORANT カラーボット 設定",
@@ -492,7 +475,7 @@
         "competitor_median_views": 265,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 28
+      "rank": 27
     },
     {
       "keyword": "カラーボット 使い方",
@@ -507,9 +490,9 @@
         "competitor_sample": 10,
         "competitor_strength": 39.0,
         "competitor_median_views": 806,
-        "checked_at": "2026-12-09T04:49:57+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 29
+      "rank": 28
     },
     {
       "keyword": "ヴァロラント チート 比較",
@@ -526,7 +509,7 @@
         "competitor_median_views": 347,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 30
+      "rank": 29
     },
     {
       "keyword": "HWID BAN 確認方法",
@@ -543,7 +526,7 @@
         "competitor_median_views": 292,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 31
+      "rank": 30
     },
     {
       "keyword": "カラーボット 料金",
@@ -560,7 +543,7 @@
         "competitor_median_views": 265,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 32
+      "rank": 31
     },
     {
       "keyword": "하드웨어 밴 해제",
@@ -575,9 +558,9 @@
         "competitor_sample": 10,
         "competitor_strength": 41.0,
         "competitor_median_views": 1260,
-        "checked_at": "2026-12-09T04:49:57+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 33
+      "rank": 32
     },
     {
       "keyword": "apex legends colorbot settings",
@@ -594,24 +577,7 @@
         "competitor_median_views": 1407,
         "checked_at": "2026-12-05T02:28:10+00:00"
       },
-      "rank": 34
-    },
-    {
-      "keyword": "APEX チート 比較",
-      "market": "JP",
-      "product": "APEX",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 10,
-        "competitor_strength": 43.0,
-        "competitor_median_views": 3188,
-        "checked_at": "2026-12-06T01:43:01+00:00"
-      },
-      "rank": 35
+      "rank": 33
     },
     {
       "keyword": "PERM V2 スプーファー",
@@ -628,7 +594,7 @@
         "competitor_median_views": 161,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 36
+      "rank": 34
     },
     {
       "keyword": "VALORANT 色認識 エイム",
@@ -645,7 +611,7 @@
         "competitor_median_views": 764,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 37
+      "rank": 35
     },
     {
       "keyword": "BAN解除 ツール",
@@ -662,7 +628,7 @@
         "competitor_median_views": 611,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 38
+      "rank": 36
     },
     {
       "keyword": "Vanguard スプーファー",
@@ -679,7 +645,7 @@
         "competitor_median_views": 2107,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 39
+      "rank": 37
     },
     {
       "keyword": "ヴァロラント スプーファー",
@@ -696,7 +662,7 @@
         "competitor_median_views": 570,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 40
+      "rank": 38
     },
     {
       "keyword": "APEX チート 購入",
@@ -711,9 +677,9 @@
         "competitor_sample": 10,
         "competitor_strength": 45.0,
         "competitor_median_views": 2140,
-        "checked_at": "2026-12-06T01:43:01+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 41
+      "rank": 39
     },
     {
       "keyword": "フォートナイト ESP",
@@ -730,7 +696,7 @@
         "competitor_median_views": 344,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 42
+      "rank": 40
     },
     {
       "keyword": "色認識 チート VALORANT",
@@ -747,7 +713,7 @@
         "competitor_median_views": 42,
         "checked_at": "2026-12-05T02:28:10+00:00"
       },
-      "rank": 43
+      "rank": 41
     },
     {
       "keyword": "colorbot aim smoothing",
@@ -761,10 +727,10 @@
         "autocomplete_best_rank": null,
         "competitor_sample": 10,
         "competitor_strength": 46.0,
-        "competitor_median_views": 1547,
-        "checked_at": "2026-12-01T09:24:28+00:00"
+        "competitor_median_views": 1580,
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 44
+      "rank": 42
     },
     {
       "keyword": "spoofer for easy anti cheat",
@@ -781,7 +747,7 @@
         "competitor_median_views": 995,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 45
+      "rank": 43
     },
     {
       "keyword": "OneClick スプーファー",
@@ -798,7 +764,7 @@
         "competitor_median_views": 1593,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 46
+      "rank": 44
     },
     {
       "keyword": "hwid spoofer vs vpn",
@@ -815,7 +781,7 @@
         "competitor_median_views": 2542,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 47
+      "rank": 45
     },
     {
       "keyword": "pixel aimbot valorant",
@@ -832,7 +798,7 @@
         "competitor_median_views": 1642,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 48
+      "rank": 46
     },
     {
       "keyword": "valorant colorbot price",
@@ -849,7 +815,7 @@
         "competitor_median_views": 1011,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 49
+      "rank": 47
     },
     {
       "keyword": "BattlEye スプーファー",
@@ -866,7 +832,7 @@
         "competitor_median_views": 2331,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 50
+      "rank": 48
     },
     {
       "keyword": "カラーボット スムージング",
@@ -883,7 +849,7 @@
         "competitor_median_views": 1856,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 51
+      "rank": 49
     },
     {
       "keyword": "perm v1 spoofer",
@@ -900,7 +866,7 @@
         "competitor_median_views": 2777,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 52
+      "rank": 50
     },
     {
       "keyword": "HWID スプーファー 設定",
@@ -917,7 +883,7 @@
         "competitor_median_views": 862,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 53
+      "rank": 51
     },
     {
       "keyword": "フォートナイト チート 安い",
@@ -932,9 +898,9 @@
         "competitor_sample": 10,
         "competitor_strength": 49.0,
         "competitor_median_views": 5178,
-        "checked_at": "2026-12-10T08:51:33+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 54
+      "rank": 52
     },
     {
       "keyword": "포트나이트 치트 구매",
@@ -951,7 +917,7 @@
         "competitor_median_views": 4101,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 55
+      "rank": 53
     },
     {
       "keyword": "apex colorbot settings",
@@ -968,7 +934,7 @@
         "competitor_median_views": 10380,
         "checked_at": "2026-12-02T16:11:25+00:00"
       },
-      "rank": 56
+      "rank": 54
     },
     {
       "keyword": "apex legends colorbot",
@@ -985,7 +951,7 @@
         "competitor_median_views": 2631,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 57
+      "rank": 55
     },
     {
       "keyword": "colorbot vs aimbot",
@@ -1002,7 +968,7 @@
         "competitor_median_views": 1355,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 58
+      "rank": 56
     },
     {
       "keyword": "valorant colorbot mouse settings",
@@ -1019,7 +985,7 @@
         "competitor_median_views": 2265,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 59
+      "rank": 57
     },
     {
       "keyword": "valorant triggerbot vs colorbot",
@@ -1036,24 +1002,7 @@
         "competitor_median_views": 1807,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 60
-    },
-    {
-      "keyword": "발로란트 에임봇",
-      "market": "KR",
-      "product": "VALORANT",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 10,
-        "competitor_strength": 50.0,
-        "competitor_median_views": 1434,
-        "checked_at": "2026-12-09T04:49:57+00:00"
-      },
-      "rank": 61
+      "rank": 58
     },
     {
       "keyword": "포트나이트 HWID 밴",
@@ -1070,7 +1019,7 @@
         "competitor_median_views": 1285,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 62
+      "rank": 59
     },
     {
       "keyword": "fortnite cheat prices",
@@ -1085,9 +1034,9 @@
         "competitor_sample": 10,
         "competitor_strength": 50.0,
         "competitor_median_views": 1520,
-        "checked_at": "2026-12-02T16:11:25+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 63
+      "rank": 60
     },
     {
       "keyword": "フォートナイト チート 2026",
@@ -1104,7 +1053,7 @@
         "competitor_median_views": 4387,
         "checked_at": "2026-12-05T02:28:10+00:00"
       },
-      "rank": 64
+      "rank": 61
     },
     {
       "keyword": "colorbot how it works",
@@ -1121,7 +1070,7 @@
         "competitor_median_views": 10504,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 65
+      "rank": 62
     },
     {
       "keyword": "fortnite cheat comparison",
@@ -1138,24 +1087,7 @@
         "competitor_median_views": 3405,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 66
-    },
-    {
-      "keyword": "カラーボット おすすめ",
-      "market": "JP",
-      "product": "Colorbot",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 10,
-        "competitor_strength": 52.0,
-        "competitor_median_views": 76933,
-        "checked_at": "2026-12-02T16:11:25+00:00"
-      },
-      "rank": 67
+      "rank": 63
     },
     {
       "keyword": "カラーボット レビュー",
@@ -1172,7 +1104,7 @@
         "competitor_median_views": 58616,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 68
+      "rank": 64
     },
     {
       "keyword": "フォートナイト BAN解除",
@@ -1189,7 +1121,7 @@
         "competitor_median_views": 858,
         "checked_at": "2026-12-05T02:28:10+00:00"
       },
-      "rank": 69
+      "rank": 65
     },
     {
       "keyword": "HWID 스푸퍼",
@@ -1204,9 +1136,9 @@
         "competitor_sample": 10,
         "competitor_strength": 52.0,
         "competitor_median_views": 1428,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 70
+      "rank": 66
     },
     {
       "keyword": "발로란트 컬러봇",
@@ -1220,10 +1152,27 @@
         "autocomplete_best_rank": null,
         "competitor_sample": 10,
         "competitor_strength": 52.0,
-        "competitor_median_views": 3462,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "competitor_median_views": 2702,
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 71
+      "rank": 67
+    },
+    {
+      "keyword": "apex legends cheat price",
+      "market": "US",
+      "product": "APEX",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 52.0,
+        "competitor_median_views": 6110,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 68
     },
     {
       "keyword": "HWID スプーファー 2026",
@@ -1240,24 +1189,24 @@
         "competitor_median_views": 1033,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 72
+      "rank": 69
     },
     {
-      "keyword": "apex legends cheat price",
-      "market": "US",
-      "product": "APEX",
+      "keyword": "永久 スプーファー",
+      "market": "JP",
+      "product": "Spoofer",
       "status": "investigate",
       "score_proxy": null,
       "evidence": {
         "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
+        "autocomplete_probes": 1,
         "autocomplete_best_rank": null,
         "competitor_sample": 10,
         "competitor_strength": 53.0,
-        "competitor_median_views": 7859,
-        "checked_at": "2026-12-06T01:43:01+00:00"
+        "competitor_median_views": 1908,
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 73
+      "rank": 70
     },
     {
       "keyword": "APEX チート 2026",
@@ -1274,7 +1223,7 @@
         "competitor_median_views": 9271,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 74
+      "rank": 71
     },
     {
       "keyword": "APEX チート 使い方",
@@ -1291,7 +1240,7 @@
         "competitor_median_views": 12486,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 75
+      "rank": 72
     },
     {
       "keyword": "フォートナイト HWID BAN",
@@ -1306,9 +1255,9 @@
         "competitor_sample": 10,
         "competitor_strength": 54.0,
         "competitor_median_views": 599,
-        "checked_at": "2026-12-06T01:43:01+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 76
+      "rank": 73
     },
     {
       "keyword": "발로란트 색상 인식 에임봇",
@@ -1323,9 +1272,9 @@
         "competitor_sample": 10,
         "competitor_strength": 54.0,
         "competitor_median_views": 53273,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 77
+      "rank": 74
     },
     {
       "keyword": "apex legends cheats",
@@ -1340,9 +1289,9 @@
         "competitor_sample": 10,
         "competitor_strength": 54.0,
         "competitor_median_views": 4614,
-        "checked_at": "2026-12-06T01:43:01+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 78
+      "rank": 75
     },
     {
       "keyword": "apex legends legit cheat",
@@ -1357,9 +1306,9 @@
         "competitor_sample": 10,
         "competitor_strength": 54.0,
         "competitor_median_views": 5289,
-        "checked_at": "2026-12-06T01:43:01+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 79
+      "rank": 76
     },
     {
       "keyword": "fortnite cheats on pc",
@@ -1376,7 +1325,7 @@
         "competitor_median_views": 2828,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 80
+      "rank": 77
     },
     {
       "keyword": "pixel colorbot",
@@ -1393,12 +1342,12 @@
         "competitor_median_views": 2414,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 81
+      "rank": 78
     },
     {
-      "keyword": "HWID スプーファー",
+      "keyword": "カラーボット おすすめ",
       "market": "JP",
-      "product": "Spoofer",
+      "product": "Colorbot",
       "status": "investigate",
       "score_proxy": null,
       "evidence": {
@@ -1407,10 +1356,10 @@
         "autocomplete_best_rank": null,
         "competitor_sample": 10,
         "competitor_strength": 55.0,
-        "competitor_median_views": 1410,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "competitor_median_views": 85240,
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 82
+      "rank": 79
     },
     {
       "keyword": "フォートナイト チート 比較",
@@ -1427,7 +1376,7 @@
         "competitor_median_views": 60405,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 83
+      "rank": 80
     },
     {
       "keyword": "フォートナイト フル チート",
@@ -1444,7 +1393,24 @@
         "competitor_median_views": 3893,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 84
+      "rank": 81
+    },
+    {
+      "keyword": "발로란트 치트",
+      "market": "KR",
+      "product": "VALORANT",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 55.0,
+        "competitor_median_views": 1179,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 82
     },
     {
       "keyword": "에이펙스 레전드 핵",
@@ -1459,9 +1425,9 @@
         "competitor_sample": 10,
         "competitor_strength": 55.0,
         "competitor_median_views": 2849,
-        "checked_at": "2026-12-10T08:51:33+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 85
+      "rank": 83
     },
     {
       "keyword": "에이펙스 치트",
@@ -1476,9 +1442,9 @@
         "competitor_sample": 10,
         "competitor_strength": 56.0,
         "competitor_median_views": 21690,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 86
+      "rank": 84
     },
     {
       "keyword": "fortnite cheats pc",
@@ -1495,7 +1461,7 @@
         "competitor_median_views": 3335,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 87
+      "rank": 85
     },
     {
       "keyword": "HWID BAN とは",
@@ -1512,7 +1478,24 @@
         "competitor_median_views": 1937,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 88
+      "rank": 86
+    },
+    {
+      "keyword": "HWID スプーファー",
+      "market": "JP",
+      "product": "Spoofer",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 57.0,
+        "competitor_median_views": 1797,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 87
     },
     {
       "keyword": "フォートナイト チート レビュー",
@@ -1529,7 +1512,7 @@
         "competitor_median_views": 189634,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 89
+      "rank": 88
     },
     {
       "keyword": "발로란트 스푸퍼",
@@ -1544,9 +1527,9 @@
         "competitor_sample": 10,
         "competitor_strength": 57.0,
         "competitor_median_views": 2538,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 90
+      "rank": 89
     },
     {
       "keyword": "フォートナイト チート 導入",
@@ -1562,6 +1545,23 @@
         "competitor_strength": 58.0,
         "competitor_median_views": 58266,
         "checked_at": "2026-12-10T08:51:33+00:00"
+      },
+      "rank": 90
+    },
+    {
+      "keyword": "フォートナイト チート 機能",
+      "market": "JP",
+      "product": "Fortnite",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 58.0,
+        "competitor_median_views": 39694,
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
       "rank": 91
     },
@@ -1600,23 +1600,6 @@
       "rank": 93
     },
     {
-      "keyword": "APEX チート",
-      "market": "JP",
-      "product": "APEX",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 10,
-        "competitor_strength": 59.0,
-        "competitor_median_views": 3613,
-        "checked_at": "2026-12-11T10:17:30+00:00"
-      },
-      "rank": 94
-    },
-    {
       "keyword": "APEX チート PC",
       "market": "JP",
       "product": "APEX",
@@ -1631,7 +1614,7 @@
         "competitor_median_views": 17483,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 95
+      "rank": 94
     },
     {
       "keyword": "フォートナイト チート おすすめ",
@@ -1648,7 +1631,7 @@
         "competitor_median_views": 139031,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 96
+      "rank": 95
     },
     {
       "keyword": "apex legends cheat comparison",
@@ -1665,7 +1648,7 @@
         "competitor_median_views": 110194,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 97
+      "rank": 96
     },
     {
       "keyword": "fortnite full cheat",
@@ -1681,6 +1664,23 @@
         "competitor_strength": 59.0,
         "competitor_median_views": 2696,
         "checked_at": "2026-12-01T09:24:28+00:00"
+      },
+      "rank": 97
+    },
+    {
+      "keyword": "APEX チート 比較",
+      "market": "JP",
+      "product": "APEX",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 60.0,
+        "competitor_median_views": 211801,
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
       "rank": 98
     },
@@ -1719,6 +1719,23 @@
       "rank": 100
     },
     {
+      "keyword": "フォートナイト チート",
+      "market": "JP",
+      "product": "Fortnite",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 61.0,
+        "competitor_median_views": 2563,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 101
+    },
+    {
       "keyword": "apex legends aimbot",
       "market": "US",
       "product": "APEX",
@@ -1733,7 +1750,7 @@
         "competitor_median_views": 6187,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 101
+      "rank": 102
     },
     {
       "keyword": "fortnite cheat how to use",
@@ -1750,7 +1767,7 @@
         "competitor_median_views": 12088,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 102
+      "rank": 103
     },
     {
       "keyword": "fortnite cheat showcase",
@@ -1767,7 +1784,7 @@
         "competitor_median_views": 3414,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 103
+      "rank": 104
     },
     {
       "keyword": "フォートナイト チート 購入",
@@ -1782,23 +1799,6 @@
         "competitor_sample": 10,
         "competitor_strength": 62.0,
         "competitor_median_views": 57725,
-        "checked_at": "2026-12-11T10:17:30+00:00"
-      },
-      "rank": 104
-    },
-    {
-      "keyword": "발로란트 치트",
-      "market": "KR",
-      "product": "VALORANT",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 10,
-        "competitor_strength": 62.0,
-        "competitor_median_views": 7805,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
       "rank": 105
@@ -1855,6 +1855,23 @@
       "rank": 108
     },
     {
+      "keyword": "포트나이트 에임봇",
+      "market": "KR",
+      "product": "Fortnite",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 64.0,
+        "competitor_median_views": 161322,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 109
+    },
+    {
       "keyword": "포트나이트 치트",
       "market": "KR",
       "product": "Fortnite",
@@ -1867,24 +1884,7 @@
         "competitor_sample": 10,
         "competitor_strength": 64.0,
         "competitor_median_views": 8739,
-        "checked_at": "2026-12-11T10:17:30+00:00"
-      },
-      "rank": 109
-    },
-    {
-      "keyword": "apex legends cheat",
-      "market": "US",
-      "product": "APEX",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 10,
-        "competitor_strength": 64.0,
-        "competitor_median_views": 1612,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
       "rank": 110
     },
@@ -1935,9 +1935,43 @@
         "competitor_sample": 10,
         "competitor_strength": 66.0,
         "competitor_median_views": 234936,
-        "checked_at": "2026-12-03T20:34:18+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
       "rank": 113
+    },
+    {
+      "keyword": "발로란트 에임봇",
+      "market": "KR",
+      "product": "VALORANT",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 66.0,
+        "competitor_median_views": 71877,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 114
+    },
+    {
+      "keyword": "포트나이트 핵",
+      "market": "KR",
+      "product": "Fortnite",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 1,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 66.0,
+        "competitor_median_views": 2525,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 115
     },
     {
       "keyword": "フォートナイト チート 動画",
@@ -1954,7 +1988,24 @@
         "competitor_median_views": 1737236,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 114
+      "rank": 116
+    },
+    {
+      "keyword": "fortnite esp",
+      "market": "US",
+      "product": "Fortnite",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 67.0,
+        "competitor_median_views": 5998,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 117
     },
     {
       "keyword": "フォートナイト チート エイム",
@@ -1971,24 +2022,41 @@
         "competitor_median_views": 663999,
         "checked_at": "2026-12-02T16:11:25+00:00"
       },
-      "rank": 115
+      "rank": 118
     },
     {
-      "keyword": "포트나이트 핵",
-      "market": "KR",
-      "product": "Fortnite",
+      "keyword": "apex legends cheat",
+      "market": "US",
+      "product": "APEX",
       "status": "investigate",
       "score_proxy": null,
       "evidence": {
         "autocomplete_hits": 0,
-        "autocomplete_probes": 1,
+        "autocomplete_probes": 2,
         "autocomplete_best_rank": null,
         "competitor_sample": 10,
         "competitor_strength": 68.0,
-        "competitor_median_views": 3628,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "competitor_median_views": 8138,
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 116
+      "rank": 119
+    },
+    {
+      "keyword": "APEX チート",
+      "market": "JP",
+      "product": "APEX",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 69.0,
+        "competitor_median_views": 39539,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 120
     },
     {
       "keyword": "발로란트 핵",
@@ -2005,7 +2073,7 @@
         "competitor_median_views": 195280,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 117
+      "rank": 121
     },
     {
       "keyword": "fortnite cheats 2026",
@@ -2022,7 +2090,7 @@
         "competitor_median_views": 5564,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 118
+      "rank": 122
     },
     {
       "keyword": "fortnite cheats in creative",
@@ -2039,41 +2107,7 @@
         "competitor_median_views": 504537,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 119
-    },
-    {
-      "keyword": "포트나이트 에임봇",
-      "market": "KR",
-      "product": "Fortnite",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 10,
-        "competitor_strength": 71.0,
-        "competitor_median_views": 109540,
-        "checked_at": "2026-12-11T10:17:30+00:00"
-      },
-      "rank": 120
-    },
-    {
-      "keyword": "valorant colorbot",
-      "market": "US",
-      "product": "Colorbot",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 10,
-        "competitor_strength": 72.0,
-        "competitor_median_views": 1190,
-        "checked_at": "2026-12-11T10:17:30+00:00"
-      },
-      "rank": 121
+      "rank": 123
     },
     {
       "keyword": "apex cheat",
@@ -2090,7 +2124,7 @@
         "competitor_median_views": 6432,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 122
+      "rank": 124
     },
     {
       "keyword": "colorbot valorant",
@@ -2107,7 +2141,58 @@
         "competitor_median_views": 1859,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 123
+      "rank": 125
+    },
+    {
+      "keyword": "valorant colorbot",
+      "market": "US",
+      "product": "Colorbot",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 73.0,
+        "competitor_median_views": 1571,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 126
+    },
+    {
+      "keyword": "hwid spoofer",
+      "market": "US",
+      "product": "Spoofer",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 76.0,
+        "competitor_median_views": 1844,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 127
+    },
+    {
+      "keyword": "valorant cheat",
+      "market": "US",
+      "product": "VALORANT",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 10,
+        "competitor_strength": 77.0,
+        "competitor_median_views": 5415,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 128
     },
     {
       "keyword": "valorant esp cheat",
@@ -2124,7 +2209,7 @@
         "competitor_median_views": 2002,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 124
+      "rank": 129
     },
     {
       "keyword": "fortnite cheat",
@@ -2138,44 +2223,10 @@
         "autocomplete_best_rank": null,
         "competitor_sample": 10,
         "competitor_strength": 78.0,
-        "competitor_median_views": 5711,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "competitor_median_views": 3085,
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 125
-    },
-    {
-      "keyword": "valorant cheat",
-      "market": "US",
-      "product": "VALORANT",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 10,
-        "competitor_strength": 78.0,
-        "competitor_median_views": 3040,
-        "checked_at": "2026-12-11T10:17:30+00:00"
-      },
-      "rank": 126
-    },
-    {
-      "keyword": "hwid spoofer",
-      "market": "US",
-      "product": "Spoofer",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 10,
-        "competitor_strength": 80.0,
-        "competitor_median_views": 4892,
-        "checked_at": "2026-12-11T10:17:30+00:00"
-      },
-      "rank": 127
+      "rank": 130
     },
     {
       "keyword": "APEX BAN解除",
@@ -2192,7 +2243,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 128
+      "rank": 131
+    },
+    {
+      "keyword": "APEX ESP",
+      "market": "JP",
+      "product": "APEX",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 132
     },
     {
       "keyword": "APEX コントローラー チート",
@@ -2209,7 +2277,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 129
+      "rank": 133
     },
     {
       "keyword": "APEX チート 動画",
@@ -2226,7 +2294,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 130
+      "rank": 134
     },
     {
       "keyword": "APEX チート 設定",
@@ -2243,7 +2311,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 131
+      "rank": 135
     },
     {
       "keyword": "VALORANT ONYX",
@@ -2260,7 +2328,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-01T09:24:28+00:00"
       },
-      "rank": 132
+      "rank": 136
     },
     {
       "keyword": "ヴァロラント エイムボット",
@@ -2277,7 +2345,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 133
+      "rank": 137
     },
     {
       "keyword": "ヴァロラント チート 2026",
@@ -2294,10 +2362,10 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-01T09:24:28+00:00"
       },
-      "rank": 134
+      "rank": 138
     },
     {
-      "keyword": "ヴァロラント チート レビュー",
+      "keyword": "ヴァロラント チート 導入",
       "market": "JP",
       "product": "VALORANT",
       "status": "investigate",
@@ -2309,26 +2377,9 @@
         "competitor_sample": 0,
         "competitor_strength": null,
         "competitor_median_views": null,
-        "checked_at": "2026-11-29T01:20:01+00:00"
+        "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 135
-    },
-    {
-      "keyword": "ヴァロラント チート 設定",
-      "market": "JP",
-      "product": "VALORANT",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 0,
-        "competitor_strength": null,
-        "competitor_median_views": null,
-        "checked_at": "2026-11-29T01:20:01+00:00"
-      },
-      "rank": 136
+      "rank": 139
     },
     {
       "keyword": "ヴァロラント チート 販売",
@@ -2345,7 +2396,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 137
+      "rank": 140
     },
     {
       "keyword": "一時 スプーファー",
@@ -2362,7 +2413,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 138
+      "rank": 141
     },
     {
       "keyword": "色認識 エイムボット",
@@ -2379,7 +2430,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 139
+      "rank": 142
     },
     {
       "keyword": "발로란트 치트 구매",
@@ -2396,7 +2447,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 140
+      "rank": 143
     },
     {
       "keyword": "apex legends cheat review",
@@ -2413,7 +2464,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 141
+      "rank": 144
     },
     {
       "keyword": "apex legends cheat tutorial",
@@ -2430,7 +2481,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 142
+      "rank": 145
     },
     {
       "keyword": "apex legends cheats settings",
@@ -2447,7 +2498,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 143
+      "rank": 146
     },
     {
       "keyword": "apex legends controller cheat",
@@ -2464,7 +2515,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 144
+      "rank": 147
     },
     {
       "keyword": "apex legends hwid spoofer",
@@ -2481,41 +2532,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 145
-    },
-    {
-      "keyword": "fortnite aim assist cheat",
-      "market": "US",
-      "product": "Fortnite",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 1,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": 1,
-        "competitor_sample": 0,
-        "competitor_strength": null,
-        "competitor_median_views": null,
-        "checked_at": "2026-11-29T01:20:01+00:00"
-      },
-      "rank": 146
-    },
-    {
-      "keyword": "fortnite esp",
-      "market": "US",
-      "product": "Fortnite",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 0,
-        "competitor_strength": null,
-        "competitor_median_views": null,
-        "checked_at": "2026-12-02T16:11:25+00:00"
-      },
-      "rank": 147
+      "rank": 148
     },
     {
       "keyword": "hwid ban fix",
@@ -2532,7 +2549,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-03T20:34:18+00:00"
       },
-      "rank": 148
+      "rank": 149
     },
     {
       "keyword": "hwid spoofer apex",
@@ -2549,7 +2566,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-01T09:24:28+00:00"
       },
-      "rank": 149
+      "rank": 150
     },
     {
       "keyword": "hwid spoofer comparison",
@@ -2566,7 +2583,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-11-30T01:56:18+00:00"
       },
-      "rank": 150
+      "rank": 151
+    },
+    {
+      "keyword": "hwid spoofer for gaming",
+      "market": "US",
+      "product": "Spoofer",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 152
     },
     {
       "keyword": "hwid spoofer price",
@@ -2583,7 +2617,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-11-30T01:56:18+00:00"
       },
-      "rank": 151
+      "rank": 153
     },
     {
       "keyword": "hwid spoofer review",
@@ -2600,7 +2634,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 152
+      "rank": 154
     },
     {
       "keyword": "hwid spoofer tutorial",
@@ -2617,7 +2651,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-05T02:28:10+00:00"
       },
-      "rank": 153
+      "rank": 155
     },
     {
       "keyword": "oneclick spoofer review",
@@ -2634,7 +2668,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 154
+      "rank": 156
     },
     {
       "keyword": "spoofer for battleye",
@@ -2651,7 +2685,41 @@
         "competitor_median_views": null,
         "checked_at": "2026-11-30T01:56:18+00:00"
       },
-      "rank": 155
+      "rank": 157
+    },
+    {
+      "keyword": "spoofer windows 10 22h2",
+      "market": "US",
+      "product": "Spoofer",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 158
+    },
+    {
+      "keyword": "temporary hwid spoofer",
+      "market": "US",
+      "product": "Spoofer",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 159
     },
     {
       "keyword": "valorant aimbot settings",
@@ -2668,7 +2736,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 156
+      "rank": 160
     },
     {
       "keyword": "valorant ban fix",
@@ -2685,7 +2753,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-05T02:28:10+00:00"
       },
-      "rank": 157
+      "rank": 161
     },
     {
       "keyword": "valorant cheat download",
@@ -2702,7 +2770,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-03T20:34:18+00:00"
       },
-      "rank": 158
+      "rank": 162
+    },
+    {
+      "keyword": "valorant cheat how to use",
+      "market": "US",
+      "product": "VALORANT",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-12T10:33:51+00:00"
+      },
+      "rank": 163
     },
     {
       "keyword": "valorant cheat prices",
@@ -2719,7 +2804,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 159
+      "rank": 164
     },
     {
       "keyword": "valorant cheat review",
@@ -2736,7 +2821,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-11-30T01:56:18+00:00"
       },
-      "rank": 160
+      "rank": 165
     },
     {
       "keyword": "valorant cheat settings",
@@ -2753,24 +2838,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 161
-    },
-    {
-      "keyword": "valorant cheat setup",
-      "market": "US",
-      "product": "VALORANT",
-      "status": "investigate",
-      "score_proxy": null,
-      "evidence": {
-        "autocomplete_hits": 0,
-        "autocomplete_probes": 2,
-        "autocomplete_best_rank": null,
-        "competitor_sample": 0,
-        "competitor_strength": null,
-        "competitor_median_views": null,
-        "checked_at": "2026-11-29T01:20:01+00:00"
-      },
-      "rank": 162
+      "rank": 166
     },
     {
       "keyword": "valorant cheat showcase",
@@ -2787,7 +2855,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-02T16:11:25+00:00"
       },
-      "rank": 163
+      "rank": 167
     },
     {
       "keyword": "valorant cheats 2026",
@@ -2804,7 +2872,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 164
+      "rank": 168
     },
     {
       "keyword": "valorant colorbot review",
@@ -2821,7 +2889,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 165
+      "rank": 169
     },
     {
       "keyword": "valorant colorbot showcase",
@@ -2838,7 +2906,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 166
+      "rank": 170
     },
     {
       "keyword": "valorant hwid spoofer",
@@ -2855,7 +2923,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 167
+      "rank": 171
     },
     {
       "keyword": "valorant onyx cheat",
@@ -2872,7 +2940,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 168
+      "rank": 172
     },
     {
       "keyword": "valorant pixelbot",
@@ -2889,7 +2957,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 169
+      "rank": 173
     },
     {
       "keyword": "valorant triggerbot",
@@ -2906,7 +2974,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-01T09:24:28+00:00"
       },
-      "rank": 170
+      "rank": 174
     },
     {
       "keyword": "valorant vanguard emulator",
@@ -2923,7 +2991,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 171
+      "rank": 175
     }
   ]
 }
