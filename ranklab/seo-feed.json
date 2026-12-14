@@ -1,8 +1,8 @@
 {
   "schema": "xday.ranklab.keyword-feed.v1",
   "mode": "keywords_only",
-  "generated_at": "2026-12-13T08:39:26+00:00",
-  "source_snapshot_at": "2026-12-13T08:37:21+00:00",
+  "generated_at": "2026-12-14T09:01:46+00:00",
+  "source_snapshot_at": "2026-12-14T08:59:42+00:00",
   "purpose": "Choose relevant SEO keywords for EXISTING video content; not video topics.",
   "methodology": "Autocomplete appearances are relative evidence, not monthly search volumes. Competitor strength is derived from a small public video sample.",
   "constraints": {
@@ -13,9 +13,9 @@
     "schedule_changes": false
   },
   "counts": {
-    "all": 182,
+    "all": 193,
     "verified": 15,
-    "investigate": 167
+    "investigate": 178
   },
   "keywords": [
     {
@@ -31,7 +31,7 @@
         "competitor_sample": 10,
         "competitor_strength": 43.0,
         "competitor_median_views": 2794,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 1
     },
@@ -99,7 +99,7 @@
         "competitor_sample": 10,
         "competitor_strength": 53.0,
         "competitor_median_views": 266,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 5
     },
@@ -116,7 +116,7 @@
         "competitor_sample": 10,
         "competitor_strength": 47.0,
         "competitor_median_views": 806,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 6
     },
@@ -150,7 +150,7 @@
         "competitor_sample": 10,
         "competitor_strength": 51.0,
         "competitor_median_views": 35734,
-        "checked_at": "2026-12-12T10:33:51+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 8
     },
@@ -371,7 +371,7 @@
         "competitor_sample": 10,
         "competitor_strength": 35.0,
         "competitor_median_views": 184,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 21
     },
@@ -422,7 +422,7 @@
         "competitor_sample": 10,
         "competitor_strength": 37.0,
         "competitor_median_views": 440,
-        "checked_at": "2026-12-05T02:28:10+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 24
     },
@@ -473,7 +473,7 @@
         "competitor_sample": 10,
         "competitor_strength": 39.0,
         "competitor_median_views": 265,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 27
     },
@@ -524,7 +524,7 @@
         "competitor_sample": 10,
         "competitor_strength": 41.0,
         "competitor_median_views": 292,
-        "checked_at": "2026-12-08T06:46:09+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 30
     },
@@ -558,7 +558,7 @@
         "competitor_sample": 10,
         "competitor_strength": 41.0,
         "competitor_median_views": 1260,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 32
     },
@@ -660,7 +660,7 @@
         "competitor_sample": 10,
         "competitor_strength": 44.0,
         "competitor_median_views": 570,
-        "checked_at": "2026-12-08T06:46:09+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 38
     },
@@ -847,7 +847,7 @@
         "competitor_sample": 10,
         "competitor_strength": 48.0,
         "competitor_median_views": 1856,
-        "checked_at": "2026-12-11T10:17:30+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 49
     },
@@ -864,7 +864,7 @@
         "competitor_sample": 10,
         "competitor_strength": 48.0,
         "competitor_median_views": 2777,
-        "checked_at": "2026-12-06T01:43:01+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 50
     },
@@ -915,7 +915,7 @@
         "competitor_sample": 10,
         "competitor_strength": 49.0,
         "competitor_median_views": 4101,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 53
     },
@@ -1000,7 +1000,7 @@
         "competitor_sample": 10,
         "competitor_strength": 49.0,
         "competitor_median_views": 1807,
-        "checked_at": "2026-12-10T08:51:33+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 58
     },
@@ -1017,7 +1017,7 @@
         "competitor_sample": 10,
         "competitor_strength": 50.0,
         "competitor_median_views": 1285,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 59
     },
@@ -1051,7 +1051,7 @@
         "competitor_sample": 10,
         "competitor_strength": 51.0,
         "competitor_median_views": 4387,
-        "checked_at": "2026-12-05T02:28:10+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 61
     },
@@ -1119,7 +1119,7 @@
         "competitor_sample": 10,
         "competitor_strength": 52.0,
         "competitor_median_views": 858,
-        "checked_at": "2026-12-05T02:28:10+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 65
     },
@@ -1153,7 +1153,7 @@
         "competitor_sample": 10,
         "competitor_strength": 52.0,
         "competitor_median_views": 2702,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 67
     },
@@ -1221,7 +1221,7 @@
         "competitor_sample": 10,
         "competitor_strength": 54.0,
         "competitor_median_views": 9271,
-        "checked_at": "2026-12-09T04:49:57+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 71
     },
@@ -1272,7 +1272,7 @@
         "competitor_sample": 10,
         "competitor_strength": 54.0,
         "competitor_median_views": 53273,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 74
     },
@@ -1408,7 +1408,7 @@
         "competitor_sample": 10,
         "competitor_strength": 55.0,
         "competitor_median_views": 1179,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 82
     },
@@ -1425,7 +1425,7 @@
         "competitor_sample": 10,
         "competitor_strength": 55.0,
         "competitor_median_views": 2849,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 83
     },
@@ -1493,7 +1493,7 @@
         "competitor_sample": 10,
         "competitor_strength": 57.0,
         "competitor_median_views": 1797,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 87
     },
@@ -1561,7 +1561,7 @@
         "competitor_sample": 10,
         "competitor_strength": 58.0,
         "competitor_median_views": 39694,
-        "checked_at": "2026-12-12T10:33:51+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 91
     },
@@ -1663,7 +1663,7 @@
         "competitor_sample": 10,
         "competitor_strength": 59.0,
         "competitor_median_views": 2696,
-        "checked_at": "2026-12-01T09:24:28+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 97
     },
@@ -1731,7 +1731,7 @@
         "competitor_sample": 10,
         "competitor_strength": 61.0,
         "competitor_median_views": 2563,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 101
     },
@@ -1850,7 +1850,7 @@
         "competitor_sample": 10,
         "competitor_strength": 64.0,
         "competitor_median_views": 161322,
-        "checked_at": "2026-12-12T10:33:51+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 108
     },
@@ -1952,7 +1952,7 @@
         "competitor_sample": 10,
         "competitor_strength": 66.0,
         "competitor_median_views": 2525,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 114
     },
@@ -2020,7 +2020,7 @@
         "competitor_sample": 10,
         "competitor_strength": 68.0,
         "competitor_median_views": 8138,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 118
     },
@@ -2037,7 +2037,7 @@
         "competitor_sample": 10,
         "competitor_strength": 69.0,
         "competitor_median_views": 39539,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 119
     },
@@ -2054,7 +2054,7 @@
         "competitor_sample": 10,
         "competitor_strength": 70.0,
         "competitor_median_views": 195280,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 120
     },
@@ -2105,7 +2105,7 @@
         "competitor_sample": 10,
         "competitor_strength": 73.0,
         "competitor_median_views": 6432,
-        "checked_at": "2026-12-08T06:46:09+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 123
     },
@@ -2122,7 +2122,7 @@
         "competitor_sample": 10,
         "competitor_strength": 73.0,
         "competitor_median_views": 1859,
-        "checked_at": "2026-12-10T08:51:33+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 124
     },
@@ -2139,7 +2139,7 @@
         "competitor_sample": 10,
         "competitor_strength": 73.0,
         "competitor_median_views": 1571,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 125
     },
@@ -2156,7 +2156,7 @@
         "competitor_sample": 10,
         "competitor_strength": 76.0,
         "competitor_median_views": 1844,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 126
     },
@@ -2173,7 +2173,7 @@
         "competitor_sample": 10,
         "competitor_strength": 77.0,
         "competitor_median_views": 5415,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 127
     },
@@ -2207,7 +2207,7 @@
         "competitor_sample": 10,
         "competitor_strength": 78.0,
         "competitor_median_views": 3085,
-        "checked_at": "2026-12-13T08:37:21+00:00"
+        "checked_at": "2026-12-14T08:59:42+00:00"
       },
       "rank": 129
     },
@@ -2246,6 +2246,23 @@
       "rank": 131
     },
     {
+      "keyword": "APEX エイムボット",
+      "market": "JP",
+      "product": "APEX",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 1,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": 1,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 132
+    },
+    {
       "keyword": "APEX コントローラー チート",
       "market": "JP",
       "product": "APEX",
@@ -2260,7 +2277,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 132
+      "rank": 133
     },
     {
       "keyword": "APEX チート おすすめ",
@@ -2277,7 +2294,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 133
+      "rank": 134
+    },
+    {
+      "keyword": "APEX チート 価格",
+      "market": "JP",
+      "product": "APEX",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 135
     },
     {
       "keyword": "APEX チート 動画",
@@ -2294,7 +2328,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 134
+      "rank": 136
     },
     {
       "keyword": "APEX チート 設定",
@@ -2311,7 +2345,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 135
+      "rank": 137
     },
     {
       "keyword": "APEX プレミアム チート",
@@ -2328,7 +2362,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 136
+      "rank": 138
     },
     {
       "keyword": "EAC スプーファー",
@@ -2345,7 +2379,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 137
+      "rank": 139
     },
     {
       "keyword": "VALORANT ONYX",
@@ -2362,7 +2396,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-01T09:24:28+00:00"
       },
-      "rank": 138
+      "rank": 140
     },
     {
       "keyword": "VALORANT チート",
@@ -2379,7 +2413,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 139
+      "rank": 141
+    },
+    {
+      "keyword": "Windows 11 スプーファー",
+      "market": "JP",
+      "product": "Spoofer",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 142
     },
     {
       "keyword": "フォートナイト チート 販売",
@@ -2396,7 +2447,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 140
+      "rank": 143
+    },
+    {
+      "keyword": "ヴァロラント BAN解除",
+      "market": "JP",
+      "product": "VALORANT",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 144
     },
     {
       "keyword": "ヴァロラント エイムボット",
@@ -2413,7 +2481,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 141
+      "rank": 145
     },
     {
       "keyword": "ヴァロラント チート 2026",
@@ -2430,7 +2498,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-01T09:24:28+00:00"
       },
-      "rank": 142
+      "rank": 146
     },
     {
       "keyword": "ヴァロラント チート 導入",
@@ -2447,7 +2515,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 143
+      "rank": 147
     },
     {
       "keyword": "ヴァロラント チート 検証",
@@ -2464,7 +2532,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 144
+      "rank": 148
     },
     {
       "keyword": "ヴァロラント チート 販売",
@@ -2481,7 +2549,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 145
+      "rank": 149
     },
     {
       "keyword": "一時 スプーファー",
@@ -2498,7 +2566,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 146
+      "rank": 150
     },
     {
       "keyword": "色認識 エイムボット",
@@ -2515,7 +2583,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 147
+      "rank": 151
     },
     {
       "keyword": "발로란트 치트 구매",
@@ -2532,7 +2600,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 148
+      "rank": 152
     },
     {
       "keyword": "apex legends ban fix",
@@ -2549,7 +2617,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 149
+      "rank": 153
     },
     {
       "keyword": "apex legends cheat review",
@@ -2566,7 +2634,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 150
+      "rank": 154
+    },
+    {
+      "keyword": "apex legends cheat setup",
+      "market": "US",
+      "product": "APEX",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 155
     },
     {
       "keyword": "apex legends cheat tutorial",
@@ -2583,7 +2668,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 151
+      "rank": 156
+    },
+    {
+      "keyword": "apex legends cheats pc",
+      "market": "US",
+      "product": "APEX",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 157
     },
     {
       "keyword": "apex legends cheats settings",
@@ -2600,7 +2702,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 152
+      "rank": 158
     },
     {
       "keyword": "apex legends controller cheat",
@@ -2617,7 +2719,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 153
+      "rank": 159
     },
     {
       "keyword": "apex legends esp",
@@ -2634,7 +2736,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 154
+      "rank": 160
     },
     {
       "keyword": "apex legends hwid spoofer",
@@ -2651,7 +2753,41 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 155
+      "rank": 161
+    },
+    {
+      "keyword": "colorbot settings tutorial",
+      "market": "US",
+      "product": "Colorbot",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 162
+    },
+    {
+      "keyword": "fortnite cheat gameplay",
+      "market": "US",
+      "product": "Fortnite",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 1,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": 1,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 163
     },
     {
       "keyword": "fortnite cheat settings",
@@ -2668,7 +2804,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 156
+      "rank": 164
+    },
+    {
+      "keyword": "fortnite permanent spoofer",
+      "market": "US",
+      "product": "Spoofer",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 165
     },
     {
       "keyword": "hwid ban explained",
@@ -2685,7 +2838,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 157
+      "rank": 166
     },
     {
       "keyword": "hwid ban fix",
@@ -2702,7 +2855,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-03T20:34:18+00:00"
       },
-      "rank": 158
+      "rank": 167
     },
     {
       "keyword": "hwid spoofer apex",
@@ -2719,7 +2872,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-01T09:24:28+00:00"
       },
-      "rank": 159
+      "rank": 168
     },
     {
       "keyword": "hwid spoofer for gaming",
@@ -2736,7 +2889,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 160
+      "rank": 169
     },
     {
       "keyword": "hwid spoofer review",
@@ -2753,7 +2906,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 161
+      "rank": 170
     },
     {
       "keyword": "hwid spoofer tutorial",
@@ -2770,7 +2923,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-05T02:28:10+00:00"
       },
-      "rank": 162
+      "rank": 171
     },
     {
       "keyword": "oneclick spoofer review",
@@ -2787,7 +2940,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 163
+      "rank": 172
     },
     {
       "keyword": "spoofer windows 10 22h2",
@@ -2804,7 +2957,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 164
+      "rank": 173
+    },
+    {
+      "keyword": "spoofer windows 11 25h2",
+      "market": "US",
+      "product": "Spoofer",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 2,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 174
     },
     {
       "keyword": "temporary hwid spoofer",
@@ -2821,7 +2991,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 165
+      "rank": 175
     },
     {
       "keyword": "valorant aimbot settings",
@@ -2838,7 +3008,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 166
+      "rank": 176
     },
     {
       "keyword": "valorant ban fix",
@@ -2855,7 +3025,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-05T02:28:10+00:00"
       },
-      "rank": 167
+      "rank": 177
     },
     {
       "keyword": "valorant cheat download",
@@ -2872,7 +3042,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-03T20:34:18+00:00"
       },
-      "rank": 168
+      "rank": 178
     },
     {
       "keyword": "valorant cheat how to use",
@@ -2889,7 +3059,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-12T10:33:51+00:00"
       },
-      "rank": 169
+      "rank": 179
     },
     {
       "keyword": "valorant cheat prices",
@@ -2906,7 +3076,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-11T10:17:30+00:00"
       },
-      "rank": 170
+      "rank": 180
     },
     {
       "keyword": "valorant cheat settings",
@@ -2923,7 +3093,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 171
+      "rank": 181
     },
     {
       "keyword": "valorant cheat showcase",
@@ -2940,7 +3110,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-02T16:11:25+00:00"
       },
-      "rank": 172
+      "rank": 182
     },
     {
       "keyword": "valorant cheats 2026",
@@ -2957,7 +3127,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 173
+      "rank": 183
     },
     {
       "keyword": "valorant colorbot review",
@@ -2974,7 +3144,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-08T06:46:09+00:00"
       },
-      "rank": 174
+      "rank": 184
     },
     {
       "keyword": "valorant colorbot showcase",
@@ -2991,7 +3161,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 175
+      "rank": 185
     },
     {
       "keyword": "valorant hwid spoofer",
@@ -3008,7 +3178,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-07T01:53:00+00:00"
       },
-      "rank": 176
+      "rank": 186
     },
     {
       "keyword": "valorant onyx cheat",
@@ -3025,7 +3195,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-10T08:51:33+00:00"
       },
-      "rank": 177
+      "rank": 187
     },
     {
       "keyword": "valorant pixelbot",
@@ -3042,7 +3212,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-09T04:49:57+00:00"
       },
-      "rank": 178
+      "rank": 188
     },
     {
       "keyword": "valorant spoofer review",
@@ -3059,7 +3229,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 179
+      "rank": 189
     },
     {
       "keyword": "valorant triggerbot",
@@ -3076,7 +3246,24 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-01T09:24:28+00:00"
       },
-      "rank": 180
+      "rank": 190
+    },
+    {
+      "keyword": "valorant val 5",
+      "market": "US",
+      "product": "VALORANT",
+      "status": "investigate",
+      "score_proxy": null,
+      "evidence": {
+        "autocomplete_hits": 0,
+        "autocomplete_probes": 1,
+        "autocomplete_best_rank": null,
+        "competitor_sample": 0,
+        "competitor_strength": null,
+        "competitor_median_views": null,
+        "checked_at": "2026-12-14T08:59:42+00:00"
+      },
+      "rank": 191
     },
     {
       "keyword": "valorant vanguard emulator",
@@ -3093,7 +3280,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-06T01:43:01+00:00"
       },
-      "rank": 181
+      "rank": 192
     },
     {
       "keyword": "valorant vector cheat",
@@ -3110,7 +3297,7 @@
         "competitor_median_views": null,
         "checked_at": "2026-12-13T08:37:21+00:00"
       },
-      "rank": 182
+      "rank": 193
     }
   ]
 }
