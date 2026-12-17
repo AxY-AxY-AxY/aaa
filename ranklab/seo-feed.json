@@ -1,8 +1,8 @@
 {
   "schema": "xday.ranklab.keyword-feed.v1",
   "mode": "keywords_only",
-  "generated_at": "2026-12-17T01:26:42+00:00",
-  "source_snapshot_at": "2026-12-17T01:25:47+00:00",
+  "generated_at": "2026-12-17T23:42:03+00:00",
+  "source_snapshot_at": "2026-12-17T23:39:58+00:00",
   "purpose": "Choose relevant SEO keywords for EXISTING video content; not video topics.",
   "methodology": "Autocomplete appearances are relative evidence, not monthly search volumes. Competitor strength is derived from a small public video sample.",
   "constraints": {
@@ -116,7 +116,7 @@
         "competitor_sample": 10,
         "competitor_strength": 47.0,
         "competitor_median_views": 1350,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 6
     },
@@ -133,7 +133,7 @@
         "competitor_sample": 10,
         "competitor_strength": 56.0,
         "competitor_median_views": 271,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 7
     },
@@ -278,15 +278,15 @@
       "market": "JP",
       "product": "Fortnite",
       "status": "verified",
-      "score_proxy": 58,
+      "score_proxy": 57,
       "evidence": {
         "autocomplete_hits": 1,
         "autocomplete_probes": 2,
-        "autocomplete_best_rank": 4,
+        "autocomplete_best_rank": 5,
         "competitor_sample": 10,
         "competitor_strength": 61.0,
         "competitor_median_views": 40331,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 16
     },
@@ -456,7 +456,7 @@
         "competitor_sample": 10,
         "competitor_strength": 37.0,
         "competitor_median_views": 410,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 26
     },
@@ -507,7 +507,7 @@
         "competitor_sample": 10,
         "competitor_strength": 38.0,
         "competitor_median_views": 489,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 29
     },
@@ -609,7 +609,7 @@
         "competitor_sample": 10,
         "competitor_strength": 41.0,
         "competitor_median_views": 1260,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 35
     },
@@ -762,7 +762,7 @@
         "competitor_sample": 10,
         "competitor_strength": 46.0,
         "competitor_median_views": 1425,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 44
     },
@@ -881,7 +881,7 @@
         "competitor_sample": 10,
         "competitor_strength": 48.0,
         "competitor_median_views": 2331,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 51
     },
@@ -898,7 +898,7 @@
         "competitor_sample": 10,
         "competitor_strength": 48.0,
         "competitor_median_views": 1856,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 52
     },
@@ -915,7 +915,7 @@
         "competitor_sample": 10,
         "competitor_strength": 48.0,
         "competitor_median_views": 3204,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 53
     },
@@ -1000,7 +1000,7 @@
         "competitor_sample": 10,
         "competitor_strength": 49.0,
         "competitor_median_views": 3632,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 58
     },
@@ -1017,7 +1017,7 @@
         "competitor_sample": 10,
         "competitor_strength": 49.0,
         "competitor_median_views": 10380,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 59
     },
@@ -1051,7 +1051,7 @@
         "competitor_sample": 10,
         "competitor_strength": 49.0,
         "competitor_median_views": 1381,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 61
     },
@@ -1136,7 +1136,7 @@
         "competitor_sample": 10,
         "competitor_strength": 50.0,
         "competitor_median_views": 4170,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 66
     },
@@ -1187,7 +1187,7 @@
         "competitor_sample": 10,
         "competitor_strength": 51.0,
         "competitor_median_views": 8842,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 69
     },
@@ -1272,7 +1272,7 @@
         "competitor_sample": 10,
         "competitor_strength": 52.0,
         "competitor_median_views": 1959,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 74
     },
@@ -1306,7 +1306,7 @@
         "competitor_sample": 10,
         "competitor_strength": 53.0,
         "competitor_median_views": 172152,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 76
     },
@@ -1357,7 +1357,7 @@
         "competitor_sample": 10,
         "competitor_strength": 54.0,
         "competitor_median_views": 55361,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 79
     },
@@ -1442,7 +1442,7 @@
         "competitor_sample": 10,
         "competitor_strength": 55.0,
         "competitor_median_views": 513,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 84
     },
@@ -1527,7 +1527,7 @@
         "competitor_sample": 10,
         "competitor_strength": 56.0,
         "competitor_median_views": 115285,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 89
     },
@@ -1595,7 +1595,7 @@
         "competitor_sample": 10,
         "competitor_strength": 57.0,
         "competitor_median_views": 2583,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 93
     },
@@ -1612,7 +1612,7 @@
         "competitor_sample": 10,
         "competitor_strength": 57.0,
         "competitor_median_views": 4135,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 94
     },
@@ -1663,7 +1663,7 @@
         "competitor_sample": 10,
         "competitor_strength": 58.0,
         "competitor_median_views": 9943,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 97
     },
@@ -1680,7 +1680,7 @@
         "competitor_sample": 10,
         "competitor_strength": 58.0,
         "competitor_median_views": 7973,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 98
     },
@@ -1697,7 +1697,7 @@
         "competitor_sample": 10,
         "competitor_strength": 58.0,
         "competitor_median_views": 3010,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 99
     },
@@ -1765,7 +1765,7 @@
         "competitor_sample": 10,
         "competitor_strength": 59.0,
         "competitor_median_views": 41055,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 103
     },
@@ -1850,7 +1850,7 @@
         "competitor_sample": 10,
         "competitor_strength": 60.0,
         "competitor_median_views": 90356,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 108
     },
@@ -1867,7 +1867,7 @@
         "competitor_sample": 10,
         "competitor_strength": 60.0,
         "competitor_median_views": 211801,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 109
     },
@@ -1986,7 +1986,7 @@
         "competitor_sample": 10,
         "competitor_strength": 62.0,
         "competitor_median_views": 34502,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 116
     },
@@ -2037,7 +2037,7 @@
         "competitor_sample": 10,
         "competitor_strength": 65.0,
         "competitor_median_views": 99454,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 119
     },
@@ -2054,7 +2054,7 @@
         "competitor_sample": 10,
         "competitor_strength": 65.0,
         "competitor_median_views": 1202,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 120
     },
@@ -2088,7 +2088,7 @@
         "competitor_sample": 10,
         "competitor_strength": 66.0,
         "competitor_median_views": 433054,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 122
     },
@@ -2105,7 +2105,7 @@
         "competitor_sample": 10,
         "competitor_strength": 66.0,
         "competitor_median_views": 511325,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 123
     },
@@ -2139,7 +2139,7 @@
         "competitor_sample": 10,
         "competitor_strength": 66.0,
         "competitor_median_views": 71877,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 125
     },
@@ -2156,7 +2156,7 @@
         "competitor_sample": 10,
         "competitor_strength": 67.0,
         "competitor_median_views": 8878,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 126
     },
@@ -2173,7 +2173,7 @@
         "competitor_sample": 10,
         "competitor_strength": 67.0,
         "competitor_median_views": 2503,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 127
     },
@@ -2224,7 +2224,7 @@
         "competitor_sample": 10,
         "competitor_strength": 68.0,
         "competitor_median_views": 6756,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 130
     },
@@ -2275,7 +2275,7 @@
         "competitor_sample": 10,
         "competitor_strength": 72.0,
         "competitor_median_views": 2204,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 133
     },
@@ -2292,7 +2292,7 @@
         "competitor_sample": 10,
         "competitor_strength": 73.0,
         "competitor_median_views": 64140,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 134
     },
@@ -2360,7 +2360,7 @@
         "competitor_sample": 10,
         "competitor_strength": 77.0,
         "competitor_median_views": 3035,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 138
     },
@@ -2377,7 +2377,7 @@
         "competitor_sample": 10,
         "competitor_strength": 77.0,
         "competitor_median_views": 5385,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 139
     },
@@ -2411,7 +2411,7 @@
         "competitor_sample": 10,
         "competitor_strength": 83.0,
         "competitor_median_views": 12222,
-        "checked_at": "2026-12-17T01:25:47+00:00"
+        "checked_at": "2026-12-17T23:39:58+00:00"
       },
       "rank": 141
     },
